@@ -1,0 +1,13 @@
+services:
+    corelab:
+        build:
+            context: .
+            dockerfile: ./Dockerfile
+        working_dir: /app/corelab
+        ports:
+            - "3030:3030"
+        volumes:
+            - type: bind
+              source: ./corelab
+              target: /app/corelab
+        command: ["npm", "run", "dev", "--", "--remote"]
