@@ -488,7 +488,7 @@ entre-temps grâce à un contrôle de version.
       <div><b>E-mails</b><span>Interface Mailer, SMTP derrière (Mailpit en dev)</span></div>
     </div>
   </div>
-  <ZoomImage src="/server-architecture-diagram.png" alt="Architecture du serveur Fastify" height="385px" />
+  <ZoomImage src="https://raw.githubusercontent.com/AdelinePat/corelab/refs/heads/main/docs/architecture/server-architecture-diagram.png" alt="Architecture du serveur Fastify" height="385px" />
 </div>
 
 <!--
@@ -601,7 +601,7 @@ Le Mailer est une interface : seule l'implémentation nodemailer parle SMTP.
       <div><b>Éditeur</b><span>TipTap ⇄ blocs de leçon, brouillon sauvegardé après 2 s</span></div>
     </div>
   </div>
-  <ZoomImage src="/client-architecture-diagram.png" alt="Architecture du client React" height="360px" />
+  <ZoomImage src="https://raw.githubusercontent.com/AdelinePat/corelab/refs/heads/main/docs/architecture/client-architecture-diagram.png" alt="Architecture du client React" height="360px" />
 </div>
 
 <div class="footnote mt-3">Les guards React contrôlent l'accès à l'affichage. Le serveur reste responsable de l'authentification et des autorisations.</div>
@@ -855,7 +855,7 @@ exactement le coverage supérieur à 80 %.
 
 # Annexe · Modèle de données, vue simplifiée
 
-<ZoomImage src="/corelab-sql-diagram.png" alt="Diagramme UML de la base SQL" height="360px" />
+<ZoomImage src="https://raw.githubusercontent.com/AdelinePat/corelab/refs/heads/main/docs/corelab-sql-diagram.png" alt="Diagramme UML de la base SQL" height="360px" />
 
 <div class="footnote">Le contenu publié et les brouillons de leçons sont stockés séparément dans MongoDB. Les entités métier et les tentatives sont stockées dans MySQL.</div>
 

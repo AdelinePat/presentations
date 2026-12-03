@@ -1,5 +1,5 @@
 services:
-    corelab:
+    corelab-pres:
         build:
             context: .
             dockerfile: ./Dockerfile
